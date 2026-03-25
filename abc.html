@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Question</title>
+    <link rel="stylesheet" href="abcd.css">
+</head>
+<body>
+    <header>
+        <div id="navbar">
+            <a><h1><b><u>The Mission Counsellor</u></b></h1></a>
+        </div>
+    </header>
+
+    <main>
+        <label><h2>Stream</h2></label>
+        <select name="options" id="options" onchange="showQuestions()">
+            <option value="">Select Stream</option>
+            <option value="AIML Engineering">AIML Engineering</option>
+            <option value="Software Engineer">Software Engineer</option>
+        </select>
+
+        <div id="softwarequesc" style="display:none">
+            <h3>Software Questions</h3>
+            <p>Q1. When you're trying to solve a problem and nothing works for a while, what usually happens next?</p>
+            <input type="radio" name="q1">I feel frustrated and want to switch tasks quickly
+            <input type="radio" name="q1">I keep trying different approaches until something clicks
+            <input type="radio" name="q1">I step back, rethink the problem, and try again later
+            <input type="radio" name="q1">I lose interest if it takes too long
+
+            <br><br>
+            <p>Q2. Imagine you wrote code that should work, but it keeps failing and you don’t know why. What would you do?</p>
+            <input type="radio" name="q2">Try random fixes until it works
+            <input type="radio" name="q2">Carefully trace each step to find the issue
+            <input type="radio" name="q2">Look up similar problems online
+            <input type="radio" name="q2">Ask someone else to solve it
+            <br><br>
+            <p>Q3. How do you feel when working on something complex that takes hours (or days) to fully understand?</p>
+            <input type="radio" name="q3">I enjoy breaking it down step by step
+            <input type="radio" name="q3">I feel okay, but prefer quicker results
+            <input type="radio" name="q3">I get overwhelmed and lose motivation
+            <input type="radio" name="q3">I avoid such tasks if possible
+            <br><br>
+            <p>Q4. When you encounter something you’ve never learned before, how do you usually approach it?</p>
+            <input type="radio" name="q4">I explore tutorials, docs, and experiment myself
+            <input type="radio" name="q4">I prefer guided instruction or classes
+            <input type="radio" name="q4">I wait until someone explains it clearly
+            <input type="radio" name="q4">I avoid it unless necessary
+            <br><br>
+            <p>Q5. How do you feel about improving something repeatedly (fixing, optimizing, refining)?</p>
+            <input type="radio" name="q5">I enjoy refining things until they’re better
+            <input type="radio" name="q5">I do it if needed, but it feels tiring
+            <input type="radio" name="q5">I prefer starting something new instead
+            <input type="radio" name="q5">I get bored quickly with repetition
+
+        </div>
+
+        <div id="aimlquesc" style="display:none">
+        <h3>AIML Questions</h3>
+        <p>Q1. When you see trends (like how people behave, or how something changes over time), what do you usually feel?</p>
+        <input type="radio" name="q1">I get curious and try to understand why it’s happening
+        <input type="radio" name="q1">I notice it but don’t think much about it
+        <input type="radio" name="q1">I only care if it’s useful to me
+        <input type="radio" name="q1">I rarely notice patterns
+        <br><br>
+        <p>Q2. Which of the following is a popular machine learning algorithm?</p>
+        <input type="radio" name="q2">Linear Regression
+        <input type="radio" name="q2">Decision Tree
+        <input type="radio" name="q2">K-Nearest Neighbors
+        <input type="radio" name="q2">All of the above
+        <br><br>
+        <p>Q3. What is the purpose of natural language processing (NLP)?</p>
+        <input type="radio" name="q3">To analyze and understand human language
+        <input type="radio" name="q3">To generate human-like text
+        <input type="radio" name="q3">To translate languages
+        <input type="radio" name="q3">All of the above
+        </div>
+
+        <br><br>
+        <button id="submitAnswers" type="submit" style="display:none;">
+            Submit
+        </button>
+        
+    </main>
+
+    <script src="amar.js"></script>
+</body>
+</html>
